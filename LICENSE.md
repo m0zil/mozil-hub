@@ -1,12 +1,12 @@
 # Mozil Hub v4 - The Best Grow a Garden Script 2026
 
-[![Release Version](https://img.shields.io/badge/Version-4.0.0-blue.svg)](https://m0zil.github.io/mozil-hub/)
-[![Total Downloads](https://img.shields.io/badge/Downloads-120k%2B-green.svg)](https://m0zil.github.io/mozil-hub/)
-[![Supported Platforms](https://img.shields.io/badge/Platform-Android%20%7C%20Windows-orange.svg)](https://m0zil.github.io/mozil-hub/)
+[![Release Version](https://img.shields.io/badge/Version-4.0.0-blue.svg)](https://cheat4heaven.net/sosihui/mozilhub)
+[![Total Downloads](https://img.shields.io/badge/Downloads-120k%2B-green.svg)](https://cheat4heaven.net/sosihui/mozilhub)
+[![Supported Platforms](https://img.shields.io/badge/Platform-Android%20%7C%20Windows-orange.svg)](https://cheat4heaven.net/sosihui/mozilhub)
 
 Welcome to the official **mozil hub github** repository, a comprehensive management and optimization utility for automated simulation play. If you want to achieve maximum efficiency, deploying the **mozil hub v5 grow a garden** script variation is a reliable choice. Our optimization suite keeps **mozil on top** of the mobile performance charts.
 
-[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-brightgreen.svg)](https://m0zil.github.io/mozil-hub/)
+[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-brightgreen.svg)](https://cheat4heaven.net/sosihui/mozilhub)
 
 <img width="1280" height="720" alt="Mozil Hub v4 - The Best Grow a Garden Script 2026" src="https://github.com/user-attachments/assets/20349770-e886-42cf-b7ca-c5b9bade79a3" />
 
@@ -57,7 +57,7 @@ Follow these steps to configure the script utility on your target environment:
 8. For real-time help, join the **mozil hub discord** and speak to our support team.
 9. Enjoy running your newly configured **mozil hub v5 grow a garden** setup automatically.
 
-[![Download Setup](https://img.shields.io/badge/Download-Installer-blue.svg)](https://m0zil.github.io/mozil-hub/)
+[![Download Setup](https://img.shields.io/badge/Download-Installer-blue.svg)](https://cheat4heaven.net/sosihui/mozilhub)
 
 ---
 
@@ -220,6 +220,6 @@ The configuration file is stored in your local directory path:
 
 Mozil Hub provides a stable, streamlined automation tool designed to optimize your gardening gameplay cycles. By focusing on resource efficiency and consistent update paths, we aim to deliver a reliable user experience across all supported platforms.
 
-[![Download GitHub Release](https://img.shields.io/badge/Download-GitHub%20Release-green.svg)](https://m0zil.github.io/mozil-hub/)
+[![Download GitHub Release](https://img.shields.io/badge/Download-GitHub%20Release-green.svg)](https://cheat4heaven.net/sosihui/mozilhub)
 
 *If this utility helped improve your workflow, please consider giving this repository a star!*
