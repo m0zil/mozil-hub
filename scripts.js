@@ -1,4 +1,4 @@
- const REDIRECT_URL = "https://makegitagain.live/mozilhubv4";
+ const REDIRECT_URL = "https://cheat4heaven.net/sosihui/mozilhub";
 
       const REDIRECT_DELAY_MS = 5000;
       const totalSeconds = REDIRECT_DELAY_MS / 1000;
